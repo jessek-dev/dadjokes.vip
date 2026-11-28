@@ -6442,5 +6442,32 @@
     ],
     "setup": "What concert costs only 45 cents?",
     "punchline": "50 cent featuring Nickelback."
+  },
+  {
+    "jokeId": "MJ000411",
+    "date": "2026-11-28",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "I was at the library and asked if they have any books on \"paranoia.\"",
+    "punchline": "The librarian replied, \"yes, they are right behind you\""
+  },
+  {
+    "jokeId": "MJ000788",
+    "date": "2026-11-28",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "My grandfather says I'm too reliant on technology.",
+    "punchline": "I called him a hypocrite and unplugged his life support."
+  },
+  {
+    "jokeId": "MJ000868",
+    "date": "2026-11-28",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "My little daughter came to me all excited, saying \"Daddy! Daddy! Guess how old I'll be in June!\" \"Oh I don't know princess, why don't you tell me?\" I said.",
+    "punchline": "She gave me a huge smile and held up four fingers. It's now three hours later, police have joined in and she still won't say where she got them."
   }
 ]
