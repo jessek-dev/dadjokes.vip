@@ -6496,5 +6496,32 @@
     ],
     "setup": "What's the difference between roast beef and pea soup?",
     "punchline": "Anyone can roast beef, but nobody can pee soup."
+  },
+  {
+    "jokeId": "MJ001014",
+    "date": "2026-12-01",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "Last night my wife asked me, \"Is it just me or is the cat getting fat?\"",
+    "punchline": "Apparently \"It's just you\" wasn't the right answer."
+  },
+  {
+    "jokeId": "MJ000052",
+    "date": "2026-12-01",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "How many South Americans does it take to change a lightbulb?",
+    "punchline": "A Brazilian"
+  },
+  {
+    "jokeId": "MJ000405",
+    "date": "2026-12-01",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "What do you call a group of killer whales playing instruments?",
+    "punchline": "An Orca-stra."
   }
 ]
