@@ -6523,5 +6523,32 @@
     ],
     "setup": "What do you call a group of killer whales playing instruments?",
     "punchline": "An Orca-stra."
+  },
+  {
+    "jokeId": "MJ000701",
+    "date": "2026-12-02",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "What do you call a guy lying on your doorstep?",
+    "punchline": "Matt."
+  },
+  {
+    "jokeId": "MJ000238",
+    "date": "2026-12-02",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "What's blue and not very heavy?",
+    "punchline": "Light blue."
+  },
+  {
+    "jokeId": "MJ000282",
+    "date": "2026-12-02",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "So a duck walks into a pharmacy and says \"Give me some chap-stick...\"",
+    "punchline": "and put it on my bill\""
   }
 ]
