@@ -6550,5 +6550,32 @@
     ],
     "setup": "So a duck walks into a pharmacy and says \"Give me some chap-stick...\"",
     "punchline": "and put it on my bill\""
+  },
+  {
+    "jokeId": "MJ000938",
+    "date": "2026-12-03",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "I hate Russian matryoshka dolls…",
+    "punchline": "They're so full of themselves."
+  },
+  {
+    "jokeId": "MJ001130",
+    "date": "2026-12-03",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "Will glass coffins be a success?",
+    "punchline": "Remains to be seen!"
+  },
+  {
+    "jokeId": "MJ001240",
+    "date": "2026-12-03",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "My wife asked \"Why do you keep pushing all my buttons?\"",
+    "punchline": "I said \"It's impossible to find the mute button!\""
   }
 ]
