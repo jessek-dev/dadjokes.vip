@@ -5,7 +5,7 @@
     <link>https://dadjokes.vip/daily/</link>
     <description>A fresh dad joke every day. Get the app at dadjokes.vip</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:30:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:05:25 GMT</lastBuildDate>
     <atom:link href="https://dadjokes.vip/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://dadjokes.vip/assets/android-chrome-192x192.png</url>
@@ -13,6 +13,24 @@
       <link>https://dadjokes.vip/daily/</link>
     </image>
 
+    <item>
+      <title>What do you say to a soldier in shining armor when he goes to bed?</title>
+      <description>What do you say to a soldier in shining armor when he goes to bed?
+
+Night-night, Knight!</description>
+      <link>https://dadjokes.vip/daily/#2026-12-04</link>
+      <guid isPermaLink="false">dadjokes-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>What do you call a young coal digger?</title>
+      <description>What do you call a young coal digger?
+
+A minor miner.</description>
+      <link>https://dadjokes.vip/daily/#2026-12-03</link>
+      <guid isPermaLink="false">dadjokes-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>How did the moose begin the letter to his cousin?</title>
       <description>How did the moose begin the letter to his cousin?
@@ -84,24 +102,6 @@ They were the fast and the furriest.</description>
       <link>https://dadjokes.vip/daily/#2026-11-25</link>
       <guid isPermaLink="false">dadjokes-2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>How did the man learn to drive the ice cream truck?</title>
-      <description>How did the man learn to drive the ice cream truck?
-
-He went to sundae school.</description>
-      <link>https://dadjokes.vip/daily/#2026-11-24</link>
-      <guid isPermaLink="false">dadjokes-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Why did the girl drop out of school?</title>
-      <description>Why did the girl drop out of school?
-
-She didn&#039;t like the principal of it.</description>
-      <link>https://dadjokes.vip/daily/#2026-11-23</link>
-      <guid isPermaLink="false">dadjokes-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
