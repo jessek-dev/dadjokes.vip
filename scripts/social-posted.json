@@ -6577,5 +6577,32 @@
     ],
     "setup": "My wife asked \"Why do you keep pushing all my buttons?\"",
     "punchline": "I said \"It's impossible to find the mute button!\""
+  },
+  {
+    "jokeId": "MJ000061",
+    "date": "2026-12-04",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "Why did the sentence fail the driving test?",
+    "punchline": "It never came to a full stop."
+  },
+  {
+    "jokeId": "MJ000003",
+    "date": "2026-12-04",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "Did you hear about the guy whose whole left side was cut off?",
+    "punchline": "He's all right now."
+  },
+  {
+    "jokeId": "MJ000427",
+    "date": "2026-12-04",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "What does a clock do when it's hungry?",
+    "punchline": "It goes back four seconds!"
   }
 ]
