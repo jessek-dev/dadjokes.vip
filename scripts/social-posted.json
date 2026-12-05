@@ -6604,5 +6604,32 @@
     ],
     "setup": "What does a clock do when it's hungry?",
     "punchline": "It goes back four seconds!"
+  },
+  {
+    "jokeId": "MJ001057",
+    "date": "2026-12-05",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "My wife still thinks I'm sexy..",
+    "punchline": "Every time I walk by her, she says \"What an ass!\""
+  },
+  {
+    "jokeId": "MJ000043",
+    "date": "2026-12-05",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "It was so cold yesterday my computer froze.",
+    "punchline": "My own fault though, I left too many windows open."
+  },
+  {
+    "jokeId": "MJ000080",
+    "date": "2026-12-05",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "Why do cows not have toes?",
+    "punchline": "They lactose!"
   }
 ]
