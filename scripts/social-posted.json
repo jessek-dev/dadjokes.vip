@@ -6631,5 +6631,32 @@
     ],
     "setup": "Why do cows not have toes?",
     "punchline": "They lactose!"
+  },
+  {
+    "jokeId": "MJ000112",
+    "date": "2026-12-06",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "What’s Forest Gump’s Facebook password?",
+    "punchline": "1forest1"
+  },
+  {
+    "jokeId": "MJ000329",
+    "date": "2026-12-06",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "What did the hat say to the scarf?",
+    "punchline": "You can hang around. I'll just go on ahead."
+  },
+  {
+    "jokeId": "MJ000461",
+    "date": "2026-12-06",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "This is my step ladder.",
+    "punchline": "I never knew my real ladder."
   }
 ]
