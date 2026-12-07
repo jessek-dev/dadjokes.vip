@@ -5,7 +5,7 @@
     <link>https://dadjokes.vip/daily/</link>
     <description>A fresh dad joke every day. Get the app at dadjokes.vip</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:15:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:43:54 GMT</lastBuildDate>
     <atom:link href="https://dadjokes.vip/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://dadjokes.vip/assets/android-chrome-192x192.png</url>
@@ -13,6 +13,15 @@
       <link>https://dadjokes.vip/daily/</link>
     </image>
 
+    <item>
+      <title>What is a quick look at a mountaintop?</title>
+      <description>What is a quick look at a mountaintop?
+
+A peak peek.</description>
+      <link>https://dadjokes.vip/daily/#2026-12-07</link>
+      <guid isPermaLink="false">dadjokes-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>What do you call bunny fur?</title>
       <description>What do you call bunny fur?
@@ -93,15 +102,6 @@ help! I&#039;m under a tack!&#039;</description>
       <link>https://dadjokes.vip/daily/#2026-11-28</link>
       <guid isPermaLink="false">dadjokes-2026-11-28</guid>
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Today I saw two rabbits racing down the road..</title>
-      <description>Today I saw two rabbits racing down the road..
-
-They were the fast and the furriest.</description>
-      <link>https://dadjokes.vip/daily/#2026-11-27</link>
-      <guid isPermaLink="false">dadjokes-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
