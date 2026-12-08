@@ -5,7 +5,7 @@
     <link>https://dadjokes.vip/daily/</link>
     <description>A fresh dad joke every day. Get the app at dadjokes.vip</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:43:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:06:44 GMT</lastBuildDate>
     <atom:link href="https://dadjokes.vip/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://dadjokes.vip/assets/android-chrome-192x192.png</url>
@@ -13,6 +13,15 @@
       <link>https://dadjokes.vip/daily/</link>
     </image>
 
+    <item>
+      <title>What is a stinky chicken?</title>
+      <description>What is a stinky chicken?
+
+A foul fowl.</description>
+      <link>https://dadjokes.vip/daily/#2026-12-08</link>
+      <guid isPermaLink="false">dadjokes-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>What is a quick look at a mountaintop?</title>
       <description>What is a quick look at a mountaintop?
@@ -93,15 +102,6 @@ I said young man, there&#039;s no need to feel down...</description>
       <link>https://dadjokes.vip/daily/#2026-11-29</link>
       <guid isPermaLink="false">dadjokes-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>What did the note stuck to the bulletin board say?</title>
-      <description>What did the note stuck to the bulletin board say?
-
-help! I&#039;m under a tack!&#039;</description>
-      <link>https://dadjokes.vip/daily/#2026-11-28</link>
-      <guid isPermaLink="false">dadjokes-2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
