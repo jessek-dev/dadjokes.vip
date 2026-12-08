@@ -6658,5 +6658,32 @@
     ],
     "setup": "This is my step ladder.",
     "punchline": "I never knew my real ladder."
+  },
+  {
+    "jokeId": "MJ000368",
+    "date": "2026-12-08",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "I went to the zoo yesterday and saw a baguette in a cage.",
+    "punchline": "It was bread in captivity."
+  },
+  {
+    "jokeId": "MJ001079",
+    "date": "2026-12-08",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "It's a five-minute walk from my house to the bar but a 45-minute walk from the bar to my house..",
+    "punchline": "The difference is staggering!"
+  },
+  {
+    "jokeId": "MJ000290",
+    "date": "2026-12-08",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "What did the scarf say to the hat?",
+    "punchline": "You go on ahead, I am going to hang around a bit longer."
   }
 ]
