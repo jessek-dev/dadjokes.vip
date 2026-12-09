@@ -5,7 +5,7 @@
     <link>https://dadjokes.vip/daily/</link>
     <description>A fresh dad joke every day. Get the app at dadjokes.vip</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:06:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:05:47 GMT</lastBuildDate>
     <atom:link href="https://dadjokes.vip/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://dadjokes.vip/assets/android-chrome-192x192.png</url>
@@ -13,6 +13,15 @@
       <link>https://dadjokes.vip/daily/</link>
     </image>
 
+    <item>
+      <title>What do you call a test tube full of gross liquid?</title>
+      <description>What do you call a test tube full of gross liquid?
+
+A vile vial.</description>
+      <link>https://dadjokes.vip/daily/#2026-12-09</link>
+      <guid isPermaLink="false">dadjokes-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>What is a stinky chicken?</title>
       <description>What is a stinky chicken?
@@ -93,15 +102,6 @@ I said young man, there&#039;s no need to feel down...</description>
       <link>https://dadjokes.vip/daily/#2026-11-30</link>
       <guid isPermaLink="false">dadjokes-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>&quot;Is this gluten free?&quot;</title>
-      <description>&quot;Is this gluten free?&quot;
-
-&quot;No, it costs money, sir.&quot;</description>
-      <link>https://dadjokes.vip/daily/#2026-11-29</link>
-      <guid isPermaLink="false">dadjokes-2026-11-29</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
