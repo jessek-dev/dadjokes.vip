@@ -6685,5 +6685,32 @@
     ],
     "setup": "What did the scarf say to the hat?",
     "punchline": "You go on ahead, I am going to hang around a bit longer."
+  },
+  {
+    "jokeId": "MJ000643",
+    "date": "2026-12-09",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "What kind of music do planets listen to?",
+    "punchline": "Nep-tunes."
+  },
+  {
+    "jokeId": "MJ000061",
+    "date": "2026-12-09",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "Why did the sentence fail the driving test?",
+    "punchline": "It never came to a full stop."
+  },
+  {
+    "jokeId": "MJ000341",
+    "date": "2026-12-09",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "Nurse: Doctor, there's a patient that says he's invisible?",
+    "punchline": "Doctor: Well, tell him I can't see him right now!"
   }
 ]
