@@ -6712,5 +6712,32 @@
     ],
     "setup": "Nurse: Doctor, there's a patient that says he's invisible?",
     "punchline": "Doctor: Well, tell him I can't see him right now!"
+  },
+  {
+    "jokeId": "MJ001213",
+    "date": "2026-12-10",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "Why'd the Mexican take anti-anxiety pills?",
+    "punchline": "For Hispanic attacks!"
+  },
+  {
+    "jokeId": "MJ000560",
+    "date": "2026-12-10",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "How does the moon cut his hair?",
+    "punchline": "Eclipse it."
+  },
+  {
+    "jokeId": "MJ000369",
+    "date": "2026-12-10",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "How does a penguin build it’s house?",
+    "punchline": "Igloos it together."
   }
 ]
