@@ -6766,5 +6766,32 @@
     ],
     "setup": "I was getting in an Uber the other day and the driver said \"I love my job, I'm my own boss, nobody tells me what to do!\" Then I said",
     "punchline": "\"Turn left here.\""
+  },
+  {
+    "jokeId": "MJ000297",
+    "date": "2026-12-12",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "\"Doctor, I’ve broken my arm in several places.\"",
+    "punchline": "Doctor: \"Well don't go to those places.\""
+  },
+  {
+    "jokeId": "MJ000150",
+    "date": "2026-12-12",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "Where do bees go to the bathroom?",
+    "punchline": "The BP station."
+  },
+  {
+    "jokeId": "MJ000368",
+    "date": "2026-12-12",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "I went to the zoo yesterday and saw a baguette in a cage.",
+    "punchline": "It was bread in captivity."
   }
 ]
