@@ -6793,5 +6793,32 @@
     ],
     "setup": "I went to the zoo yesterday and saw a baguette in a cage.",
     "punchline": "It was bread in captivity."
+  },
+  {
+    "jokeId": "MJ001079",
+    "date": "2026-12-13",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "It's a five-minute walk from my house to the bar but a 45-minute walk from the bar to my house..",
+    "punchline": "The difference is staggering!"
+  },
+  {
+    "jokeId": "MJ000369",
+    "date": "2026-12-13",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "How does a penguin build it’s house?",
+    "punchline": "Igloos it together."
+  },
+  {
+    "jokeId": "MJ000078",
+    "date": "2026-12-13",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "What did the beaver say to the tree?",
+    "punchline": "It's been nice gnawing you."
   }
 ]
