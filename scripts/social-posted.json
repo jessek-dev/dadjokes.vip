@@ -6820,5 +6820,32 @@
     ],
     "setup": "What did the beaver say to the tree?",
     "punchline": "It's been nice gnawing you."
+  },
+  {
+    "jokeId": "MJ000361",
+    "date": "2026-12-14",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "I been watching a channel on TV that is strictly just about origami —",
+    "punchline": "Of course it is paper-view."
+  },
+  {
+    "jokeId": "MJ000058",
+    "date": "2026-12-14",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "What do you call a snake who builds houses?",
+    "punchline": "A boa constructor!"
+  },
+  {
+    "jokeId": "MJ000130",
+    "date": "2026-12-14",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "Just read a few facts about frogs.",
+    "punchline": "They were ribbiting."
   }
 ]
