@@ -6847,5 +6847,32 @@
     ],
     "setup": "Just read a few facts about frogs.",
     "punchline": "They were ribbiting."
+  },
+  {
+    "jokeId": "MJ001035",
+    "date": "2026-12-15",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "A sweater I purchased was picking up static electricity, so I decided to return it..",
+    "punchline": "They gave me another one free of charge!"
+  },
+  {
+    "jokeId": "MJ001227",
+    "date": "2026-12-15",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "I wonder what you get if you cross a rhinoceros and an elephant?",
+    "punchline": "Ell if I know!"
+  },
+  {
+    "jokeId": "MJ000213",
+    "date": "2026-12-15",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "Did you hear about the kidnapping at school?",
+    "punchline": "It's ok, he woke up."
   }
 ]
