@@ -6874,5 +6874,32 @@
     ],
     "setup": "Did you hear about the kidnapping at school?",
     "punchline": "It's ok, he woke up."
+  },
+  {
+    "jokeId": "MJ000419",
+    "date": "2026-12-16",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "R.I.P. boiled water.",
+    "punchline": "You will be mist."
+  },
+  {
+    "jokeId": "MJ001113",
+    "date": "2026-12-16",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "For my wife's Christmas present, I took her to an orchard. We stared at trees for like a half an hour.",
+    "punchline": "Not the Apple watch she was expecting!"
+  },
+  {
+    "jokeId": "MJ000214",
+    "date": "2026-12-16",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "I asked my date to go to the gym the other day. They never showed up.",
+    "punchline": "That's when I knew we wouldn't work out."
   }
 ]
