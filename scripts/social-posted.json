@@ -6901,5 +6901,32 @@
     ],
     "setup": "I asked my date to go to the gym the other day. They never showed up.",
     "punchline": "That's when I knew we wouldn't work out."
+  },
+  {
+    "jokeId": "MJ001323",
+    "date": "2026-12-16",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "My wife said \"If you win the lottery would you still love me?\"",
+    "punchline": "I said \"Of course I would. I'd miss you, but I'd still love you!\""
+  },
+  {
+    "jokeId": "MJ000214",
+    "date": "2026-12-16",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "I asked my date to go to the gym the other day. They never showed up.",
+    "punchline": "That's when I knew we wouldn't work out."
+  },
+  {
+    "jokeId": "MJ000845",
+    "date": "2026-12-16",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "What do you call a deer with no eyes? …",
+    "punchline": "No eye deer."
   }
 ]
