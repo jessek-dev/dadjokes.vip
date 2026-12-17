@@ -6928,5 +6928,32 @@
     ],
     "setup": "What do you call a deer with no eyes? …",
     "punchline": "No eye deer."
+  },
+  {
+    "jokeId": "MJ001201",
+    "date": "2026-12-17",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "My wife's been so rude to me since I got a wheelchair.",
+    "punchline": "She's been pushing me around and talking behind my back!"
+  },
+  {
+    "jokeId": "MJ000287",
+    "date": "2026-12-17",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "Which side of the chicken has more feathers?",
+    "punchline": "The outside."
+  },
+  {
+    "jokeId": "MJ000243",
+    "date": "2026-12-17",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "A quick shoutout to all of the sidewalks out there...",
+    "punchline": "Thanks for keeping me off the streets."
   }
 ]
