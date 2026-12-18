@@ -6955,5 +6955,32 @@
     ],
     "setup": "A quick shoutout to all of the sidewalks out there...",
     "punchline": "Thanks for keeping me off the streets."
+  },
+  {
+    "jokeId": "MJ000075",
+    "date": "2026-12-18",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "Why are oranges the smartest fruit?",
+    "punchline": "Because they are made to concentrate."
+  },
+  {
+    "jokeId": "MJ000140",
+    "date": "2026-12-18",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "In my career as a lumberjack I cut down exactly 52,487 trees.",
+    "punchline": "I know because I kept a log."
+  },
+  {
+    "jokeId": "MJ001079",
+    "date": "2026-12-18",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "It's a five-minute walk from my house to the bar but a 45-minute walk from the bar to my house..",
+    "punchline": "The difference is staggering!"
   }
 ]
