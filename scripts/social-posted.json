@@ -6982,5 +6982,32 @@
     ],
     "setup": "It's a five-minute walk from my house to the bar but a 45-minute walk from the bar to my house..",
     "punchline": "The difference is staggering!"
+  },
+  {
+    "jokeId": "MJ000966",
+    "date": "2026-12-19",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "My wife and I have reached the difficult decision that we do not want children.",
+    "punchline": "If anybody does, please just send me your contact details and we can drop them off tomorrow."
+  },
+  {
+    "jokeId": "MJ000075",
+    "date": "2026-12-19",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "Why are oranges the smartest fruit?",
+    "punchline": "Because they are made to concentrate."
+  },
+  {
+    "jokeId": "MJ000024",
+    "date": "2026-12-19",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "What do you call a female snake?",
+    "punchline": "misssssssss"
   }
 ]
