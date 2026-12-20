@@ -7009,5 +7009,32 @@
     ],
     "setup": "What do you call a female snake?",
     "punchline": "misssssssss"
+  },
+  {
+    "jokeId": "MJ000173",
+    "date": "2026-12-20",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "I tried to milk a cow today, but was unsuccessful.",
+    "punchline": "Udder failure."
+  },
+  {
+    "jokeId": "MJ000488",
+    "date": "2026-12-20",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "What kind of award did the dentist receive?",
+    "punchline": "A little plaque."
+  },
+  {
+    "jokeId": "MJ000677",
+    "date": "2026-12-20",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "What did the Buffalo say to his little boy when he dropped him off at school?",
+    "punchline": "Bison."
   }
 ]
