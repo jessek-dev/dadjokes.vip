@@ -7036,5 +7036,32 @@
     ],
     "setup": "What did the Buffalo say to his little boy when he dropped him off at school?",
     "punchline": "Bison."
+  },
+  {
+    "jokeId": "MJ000139",
+    "date": "2026-12-21",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "I considered building the patio by myself.",
+    "punchline": "But I didn't have the stones."
+  },
+  {
+    "jokeId": "MJ001114",
+    "date": "2026-12-21",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "I was so angry yesterday that I threw my keyboard against the wall and parts went everywhere.",
+    "punchline": "That's when the shift hit the fan!"
+  },
+  {
+    "jokeId": "MJ001324",
+    "date": "2026-12-21",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "My therapist said I have a phobia of getting married. He asked \"Do you know what your symptoms are?\"",
+    "punchline": "I said \"I can't say I do!\""
   }
 ]
