@@ -7063,5 +7063,32 @@
     ],
     "setup": "My therapist said I have a phobia of getting married. He asked \"Do you know what your symptoms are?\"",
     "punchline": "I said \"I can't say I do!\""
+  },
+  {
+    "jokeId": "MJ001240",
+    "date": "2026-12-22",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "My wife asked \"Why do you keep pushing all my buttons?\"",
+    "punchline": "I said \"It's impossible to find the mute button!\""
+  },
+  {
+    "jokeId": "MJ000461",
+    "date": "2026-12-22",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "This is my step ladder.",
+    "punchline": "I never knew my real ladder."
+  },
+  {
+    "jokeId": "MJ001201",
+    "date": "2026-12-22",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "My wife's been so rude to me since I got a wheelchair.",
+    "punchline": "She's been pushing me around and talking behind my back!"
   }
 ]
