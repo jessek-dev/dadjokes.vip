@@ -7090,5 +7090,32 @@
     ],
     "setup": "My wife's been so rude to me since I got a wheelchair.",
     "punchline": "She's been pushing me around and talking behind my back!"
+  },
+  {
+    "jokeId": "MJ000003",
+    "date": "2026-12-23",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "Did you hear about the guy whose whole left side was cut off?",
+    "punchline": "He's all right now."
+  },
+  {
+    "jokeId": "MJ000565",
+    "date": "2026-12-23",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "What do you call an Argentinian with a rubber toe?",
+    "punchline": "Roberto"
+  },
+  {
+    "jokeId": "MJ000070",
+    "date": "2026-12-23",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "What do you get when you cross a pig and a pineapple?",
+    "punchline": "A porky pine"
   }
 ]
