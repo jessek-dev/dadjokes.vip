@@ -7117,5 +7117,32 @@
     ],
     "setup": "What do you get when you cross a pig and a pineapple?",
     "punchline": "A porky pine"
+  },
+  {
+    "jokeId": "MJ000086",
+    "date": "2026-12-24",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "Why did Mozart kill all his chickens?",
+    "punchline": "Because when he asked them who the best composer was, they'd all say \"Bach bach bach!\""
+  },
+  {
+    "jokeId": "MJ000568",
+    "date": "2026-12-24",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "Someone asked me to name two structures that hold water.",
+    "punchline": "I said \"Well dam\""
+  },
+  {
+    "jokeId": "MJ000342",
+    "date": "2026-12-24",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "What was a more important invention than the first telephone?",
+    "punchline": "The second one."
   }
 ]
