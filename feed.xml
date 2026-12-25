@@ -5,7 +5,7 @@
     <link>https://dadjokes.vip/daily/</link>
     <description>A fresh dad joke every day. Get the app at dadjokes.vip</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:12:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:56:54 GMT</lastBuildDate>
     <atom:link href="https://dadjokes.vip/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://dadjokes.vip/assets/android-chrome-192x192.png</url>
@@ -13,6 +13,15 @@
       <link>https://dadjokes.vip/daily/</link>
     </image>
 
+    <item>
+      <title>Why can&#039;t you borrow money from a leprechaun?</title>
+      <description>Why can&#039;t you borrow money from a leprechaun?
+
+Because they&#039;re always a little short.</description>
+      <link>https://dadjokes.vip/daily/#2026-12-25</link>
+      <guid isPermaLink="false">dadjokes-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>I was going to tell the joke about the tropical birds I glued together.</title>
       <description>I was going to tell the joke about the tropical birds I glued together.
@@ -93,15 +102,6 @@ There had been a lot of red flags</description>
       <link>https://dadjokes.vip/daily/#2026-12-16</link>
       <guid isPermaLink="false">dadjokes-2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>So my wife challenged me to a game of strip poker, but..</title>
-      <description>So my wife challenged me to a game of strip poker, but..
-
-turns out she just wanted to do laundry. So I folded.</description>
-      <link>https://dadjokes.vip/daily/#2026-12-15</link>
-      <guid isPermaLink="false">dadjokes-2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
