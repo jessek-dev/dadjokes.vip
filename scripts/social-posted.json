@@ -7171,5 +7171,32 @@
     ],
     "setup": "I don't trust stairs.",
     "punchline": "They're always up to something."
+  },
+  {
+    "jokeId": "MJ000581",
+    "date": "2026-12-26",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "My boss told me that he was going to fire the person with the worst posture.",
+    "punchline": "I have a hunch, it might be me."
+  },
+  {
+    "jokeId": "MJ000007",
+    "date": "2026-12-26",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "I knew I shouldn't steal a mixer from work...",
+    "punchline": "but it was a whisk I was willing to take.\""
+  },
+  {
+    "jokeId": "MJ000353",
+    "date": "2026-12-26",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "What do you call a fat psychic?",
+    "punchline": "A four-chin teller."
   }
 ]
