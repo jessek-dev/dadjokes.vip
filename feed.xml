@@ -5,7 +5,7 @@
     <link>https://dadjokes.vip/daily/</link>
     <description>A fresh dad joke every day. Get the app at dadjokes.vip</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 04:55:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:42:59 GMT</lastBuildDate>
     <atom:link href="https://dadjokes.vip/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://dadjokes.vip/assets/android-chrome-192x192.png</url>
@@ -13,6 +13,15 @@
       <link>https://dadjokes.vip/daily/</link>
     </image>
 
+    <item>
+      <title>Someone glued my deck of cards together</title>
+      <description>Someone glued my deck of cards together
+
+I can’t deal.</description>
+      <link>https://dadjokes.vip/daily/#2026-12-27</link>
+      <guid isPermaLink="false">dadjokes-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>A gymnast walks into a bar.</title>
       <description>A gymnast walks into a bar.
@@ -93,15 +102,6 @@ That&#039;s got to be a record.</description>
       <link>https://dadjokes.vip/daily/#2026-12-18</link>
       <guid isPermaLink="false">dadjokes-2026-12-18</guid>
       <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>If New York is the city that never sleeps, what is the city that never wakes up?</title>
-      <description>If New York is the city that never sleeps, what is the city that never wakes up?
-
-Ta-coma</description>
-      <link>https://dadjokes.vip/daily/#2026-12-17</link>
-      <guid isPermaLink="false">dadjokes-2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
