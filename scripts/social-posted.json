@@ -7198,5 +7198,32 @@
     ],
     "setup": "What do you call a fat psychic?",
     "punchline": "A four-chin teller."
+  },
+  {
+    "jokeId": "MJ001199",
+    "date": "2026-12-27",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "Earlier today on the beach I got hit by a wave of cake.",
+    "punchline": "It was a tiramisu-nami!"
+  },
+  {
+    "jokeId": "MJ000379",
+    "date": "2026-12-27",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "Bought a new jacket suit the other day and it burst into flames.",
+    "punchline": "Well, it was a blazer"
+  },
+  {
+    "jokeId": "MJ000697",
+    "date": "2026-12-27",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "Why are giraffes so slow to apologize?",
+    "punchline": "Because it takes them a long time to swallow their pride."
   }
 ]
