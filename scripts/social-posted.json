@@ -7225,5 +7225,32 @@
     ],
     "setup": "Why are giraffes so slow to apologize?",
     "punchline": "Because it takes them a long time to swallow their pride."
+  },
+  {
+    "jokeId": "MJ000710",
+    "date": "2026-12-28",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "My mother said, \"You won't amount to anything because you always procrastinate.\" …",
+    "punchline": "I said, \"Oh yeah… Just you wait.\""
+  },
+  {
+    "jokeId": "MJ000839",
+    "date": "2026-12-28",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "What do you call a caveman's fart? …",
+    "punchline": "A blast from the past."
+  },
+  {
+    "jokeId": "MJ000464",
+    "date": "2026-12-28",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "It's been months since I bought the book \"how to scam people online.\"",
+    "punchline": "It still hasn't turned up."
   }
 ]
