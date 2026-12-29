@@ -7252,5 +7252,32 @@
     ],
     "setup": "It's been months since I bought the book \"how to scam people online.\"",
     "punchline": "It still hasn't turned up."
+  },
+  {
+    "jokeId": "MJ001170",
+    "date": "2026-12-29",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "Tomorrow my son and I are getting new glasses.",
+    "punchline": "After that, we'll see!"
+  },
+  {
+    "jokeId": "MJ000173",
+    "date": "2026-12-29",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "I tried to milk a cow today, but was unsuccessful.",
+    "punchline": "Udder failure."
+  },
+  {
+    "jokeId": "MJ000196",
+    "date": "2026-12-29",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "What do you call a dog that can do magic tricks?",
+    "punchline": "a labracadabrador"
   }
 ]
