@@ -5,7 +5,7 @@
     <link>https://dadjokes.vip/daily/</link>
     <description>A fresh dad joke every day. Get the app at dadjokes.vip</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:14:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:20:30 GMT</lastBuildDate>
     <atom:link href="https://dadjokes.vip/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://dadjokes.vip/assets/android-chrome-192x192.png</url>
@@ -13,6 +13,15 @@
       <link>https://dadjokes.vip/daily/</link>
     </image>
 
+    <item>
+      <title>What&#039;s the most average state in America?</title>
+      <description>What&#039;s the most average state in America?
+
+Oklahoma, I could go into depth about why, but in short, it&#039;s just OK.</description>
+      <link>https://dadjokes.vip/daily/#2026-12-30</link>
+      <guid isPermaLink="false">dadjokes-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Why do leprechauns not like fool&#039;s gold?</title>
       <description>Why do leprechauns not like fool&#039;s gold?
@@ -93,15 +102,6 @@ It wasn’t great… but it was OK.</description>
       <link>https://dadjokes.vip/daily/#2026-12-21</link>
       <guid isPermaLink="false">dadjokes-2026-12-21</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Con is the opposite of pro.</title>
-      <description>Con is the opposite of pro.
-
-So the opposite of progress is congress.</description>
-      <link>https://dadjokes.vip/daily/#2026-12-20</link>
-      <guid isPermaLink="false">dadjokes-2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
