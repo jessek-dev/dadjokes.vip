@@ -7279,5 +7279,32 @@
     ],
     "setup": "What do you call a dog that can do magic tricks?",
     "punchline": "a labracadabrador"
+  },
+  {
+    "jokeId": "MJ001114",
+    "date": "2026-12-30",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "I was so angry yesterday that I threw my keyboard against the wall and parts went everywhere.",
+    "punchline": "That's when the shift hit the fan!"
+  },
+  {
+    "jokeId": "MJ000761",
+    "date": "2026-12-30",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "I stayed up all night wondering where the sun went…",
+    "punchline": "Then it dawned on me."
+  },
+  {
+    "jokeId": "MJ000586",
+    "date": "2026-12-30",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "Have you heard about the film \"Constipation\"?",
+    "punchline": "You probably haven't because it's not out yet."
   }
 ]
