@@ -7333,5 +7333,32 @@
     ],
     "setup": "My husband and I were happy for 20 years.",
     "punchline": "And then we met."
+  },
+  {
+    "jokeId": "MJ000043",
+    "date": "2027-01-01",
+    "platforms": [
+      "twitter"
+    ],
+    "setup": "It was so cold yesterday my computer froze.",
+    "punchline": "My own fault though, I left too many windows open."
+  },
+  {
+    "jokeId": "MJ000840",
+    "date": "2027-01-01",
+    "platforms": [
+      "reddit"
+    ],
+    "setup": "What do you call 4 Mexicans in quicksand? …",
+    "punchline": "Quatro Sinko."
+  },
+  {
+    "jokeId": "MJ000058",
+    "date": "2027-01-01",
+    "platforms": [
+      "bluesky"
+    ],
+    "setup": "What do you call a snake who builds houses?",
+    "punchline": "A boa constructor!"
   }
 ]
