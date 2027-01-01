@@ -5,7 +5,7 @@
     <link>https://dadjokes.vip/daily/</link>
     <description>A fresh dad joke every day. Get the app at dadjokes.vip</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:22:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:44:26 GMT</lastBuildDate>
     <atom:link href="https://dadjokes.vip/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://dadjokes.vip/assets/android-chrome-192x192.png</url>
@@ -13,6 +13,15 @@
       <link>https://dadjokes.vip/daily/</link>
     </image>
 
+    <item>
+      <title>Why don&#039;t scientists trust atoms?</title>
+      <description>Why don&#039;t scientists trust atoms?
+
+Because they&#039;re always making up things.</description>
+      <link>https://dadjokes.vip/daily/#2027-01-01</link>
+      <guid isPermaLink="false">dadjokes-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>My wife phoned me in a panic. &quot;Tom, is it possible to get red wine out of the carpet?&quot; she asked.</title>
       <description>My wife phoned me in a panic. &quot;Tom, is it possible to get red wine out of the carpet?&quot; she asked.
@@ -93,15 +102,6 @@ Estimates put it anywhere from 451 to 1984</description>
       <link>https://dadjokes.vip/daily/#2026-12-23</link>
       <guid isPermaLink="false">dadjokes-2026-12-23</guid>
       <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>I was hooked on auctions after only going once ...</title>
-      <description>I was hooked on auctions after only going once ...
-
-...going twice…</description>
-      <link>https://dadjokes.vip/daily/#2026-12-22</link>
-      <guid isPermaLink="false">dadjokes-2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
