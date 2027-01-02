@@ -5,7 +5,7 @@
     <link>https://dadjokes.vip/daily/</link>
     <description>A fresh dad joke every day. Get the app at dadjokes.vip</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:44:26 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:10:17 GMT</lastBuildDate>
     <atom:link href="https://dadjokes.vip/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://dadjokes.vip/assets/android-chrome-192x192.png</url>
@@ -13,6 +13,15 @@
       <link>https://dadjokes.vip/daily/</link>
     </image>
 
+    <item>
+      <title>The programmer went broke</title>
+      <description>The programmer went broke
+
+because he lost his cache.</description>
+      <link>https://dadjokes.vip/daily/#2027-01-02</link>
+      <guid isPermaLink="false">dadjokes-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Why don&#039;t scientists trust atoms?</title>
       <description>Why don&#039;t scientists trust atoms?
@@ -93,15 +102,6 @@ But never mind, it&#039;s toucan fusing.</description>
       <link>https://dadjokes.vip/daily/#2026-12-24</link>
       <guid isPermaLink="false">dadjokes-2026-12-24</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>How many books are there based on an evil government with thought police?</title>
-      <description>How many books are there based on an evil government with thought police?
-
-Estimates put it anywhere from 451 to 1984</description>
-      <link>https://dadjokes.vip/daily/#2026-12-23</link>
-      <guid isPermaLink="false">dadjokes-2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
